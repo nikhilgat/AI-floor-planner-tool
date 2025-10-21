@@ -212,9 +212,14 @@ document.addEventListener('DOMContentLoaded', async () => {
                     obj.style.height = `${Math.max(20, newHeight)}px`;
                     // Scale img offset proportionally
                     const img = obj.querySelector('img');
-                    const scale = newWidth / startWidth;
-                    img.style.left = `${parseFloat(img.style.left || 0) * scale}px`;
-                    img.style.top = `${parseFloat(img.style.top || 0) * scale}px`;
+                    const scaleX = newWidth / startWidth;
+                    const scaleY = newHeight / startHeight;
+                    img.style.transformOrigin = 'center center';
+                    img.style.transform = `translate(-50%, -50%) scale(${scaleX}, ${scaleY})`;
+                    img.style.position = 'absolute';
+                    img.style.left = '50%';
+                    img.style.top = '50%';
+
                     updateFurnitureDimensionLabel(obj);
                     obj.classList.remove('colliding');
                 } else {
