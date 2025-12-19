@@ -528,10 +528,10 @@ document.addEventListener('DOMContentLoaded', async () => {
         feature.innerHTML = `<div class="dimension-display"></div>`;
 
         if (type === 'door') {
-            feature.style.background = 'linear-gradient(to right, #3b82f6 0%, #1e3a8a 100%)';
-            feature.style.border = '2px solid #60a5fa';
+            feature.style.background = 'linear-gradient(to right, #ff5100ff 0%, #ff6600ff 100%)';
+            feature.style.border = '2px solid #ff782fff';
             feature.style.borderRadius = '3px';
-            feature.style.boxShadow = '0 0 8px rgba(59,130,246,0.5)';
+            feature.style.boxShadow = '0 0 8px rgba(255, 115, 0, 0.5)';
         } else if (type === 'window') {
             feature.style.background = 'linear-gradient(145deg, #38bdf8 0%, #0ea5e9 100%)';
             feature.style.border = '2px solid #7dd3fc';
